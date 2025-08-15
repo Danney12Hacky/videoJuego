@@ -1,0 +1,96 @@
+.games-container {
+  background-color: #711b32c2;
+  padding: 40px 20px 420px 20px;
+  border-radius: 50px;
+  width: 400px; /* Ancho del 80% para centrar horizontalmente */
+  margin:20px auto; /* Margen superior e inferior de 20px, centrado horizontalmente */
+  color: white;
+  font-family: sans-serif;
+}
+.games-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  background: #d7b3b3;
+  border: none;
+  font-size: 20px;
+  color: #711b32c2;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 20px; 
+}
+
+
+.add-btn {
+  background-color: #33a154;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  font-size: 16px;
+  margin: 15px 0;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 40px;
+}
+
+.games-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.game-card {
+  display: flex;
+  align-items: center;
+  background-color: #fefefe72;
+  border-radius: 25px;
+  padding: 10px;
+}
+
+.game-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.game-info {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.game-info h3 {
+  font-size: 14px;
+  margin: 0;
+  color: #a33d3d;
+}
+
+.game-info p {
+  font-size: 12px;
+  color: #555;
+}
+
+.game-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  background-color: #711b32ae;
+  color: white;
+  border: none;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn {
+  background-color: #991e1e;
+}
+.games-header h2{
+    font-family: cursive;
+}

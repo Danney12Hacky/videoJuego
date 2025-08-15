@@ -1,0 +1,152 @@
+/* Reset y configuración base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+/* Fondo con gradiente vertical */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #e668969c, hwb(334 31% 37%));
+  padding: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Tarjeta principal */
+.login-card {
+  background: rgba(255, 255, 255, 0.089);
+  backdrop-filter: blur(12px);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  text-align: center;
+  max-width: 320px;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+/* Logo de texto */
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 4rem;
+  position: relative;
+  z-index: 15;
+}
+
+.logo-dark {
+  color: #700606d2;
+  font-family: cursive;
+}
+
+.logo-light {
+  color: #fff;
+  font-family: cursive;
+}
+
+/* Contenedor de Mario dentro del login card */
+.mario-background {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  opacity: 1;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mario {
+  display: block;
+  margin: 0 auto -20px auto;
+  width: 300px;
+  max-width: 100%;
+  z-index: 1;
+  position: relative;
+  pointer-events: none;
+  transform: scaleY(1.5);
+}
+
+/* Formulario */
+.login-form {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: center;
+  background: transparent;
+  padding-top: 0;
+}
+
+
+
+/* Mensajes de error hacia la izquierda */
+.input-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  position: relative;
+  padding: 0.6rem 3rem;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.65); /* Más notorio pero translúcido */
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+  color: #333;
+}
+
+/* Mensajes de error */
+.error-text {
+  color: #7b1919;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+  margin-left: 0.5rem;
+  text-align: left;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  background: rgba(138, 2, 41, 0.473);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+  margin-top: 0.5rem;
+  box-sizing: border-box;
+  display: block;
+}
+
+/*estilos para la parte externa de la pagina LAYOUT*/
+.layout-body {
+  background: linear-gradient(to bottom, #e668969c, hwb(334 31% 37%));
+  color: #eaeaea;
+  min-height: 100vh; /* ocupa toda la pantalla */
+  display: flex;
+  flex-direction: column;
+}
