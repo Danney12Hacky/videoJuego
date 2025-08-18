@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 //Importamos el cliente de prisma para poder interactuar con la base de datos
-import { PrismaClient } from "@/app/generated/prisma";
-
-const prisma = new PrismaClient();
+import { prisma } from "@/lib/prisma";
 // Buscar por id
 export async function GET(request, { params }) {
   try {
@@ -35,45 +33,24 @@ export async function DELETE(request, { params }) {
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 }
-//Actualizamos un juego por su id
-export async function PUT(request) {
+
+// Actualizar un juego
+export async function PUT(req, { params }) {
+  const { id } = params;
+  const data = await req.json();
   try {
-    const formData = await request.formData();
-
-    const id_game = parseInt(formData.get("id_game")); // ID del juego a editar
-    const title = formData.get("title");
-    const platform_id = parseInt(formData.get("platform_id"));
-    const category_id = parseInt(formData.get("category_id"));
-    const year = parseInt(formData.get("year"));
-    const file = formData.get("cover");
-
-    let filePath = null;
-
-    if (file && file.name) {
-      const bytes = await file.arrayBuffer();
-      const buffer = Buffer.from(bytes);
-
-      const uploadDir = path.join(process.cwd(), "public", "uploads");
-      const fileName = Date.now() + "-" + file.name.replace(/\s/g, "_");
-      filePath = `/uploads/${fileName}`;
-
-      await writeFile(path.join(uploadDir, fileName), buffer);
-    }
-
-    const game = await prisma.Game.update({
-      where: { id_game },
+    const updated = await prisma.game.update({
+      where: { id_game: Number(id) },
       data: {
-        title,
-        platform_id,
-        category_id,
-        year,
-        ...(filePath && { cover: filePath }), 
+        title: data.title,
+        platform_id: Number(data.platform_id),
+        category_id: Number(data.category_id),
+        year: Number(data.year),
+        cover: data.cover, // puedes manejar upload aparte
       },
     });
-
-    return NextResponse.json(game);
+    return NextResponse.json(updated);
   } catch (error) {
-    console.error("Error al editar juego:", error);
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 }

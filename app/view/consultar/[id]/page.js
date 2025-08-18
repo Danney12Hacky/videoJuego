@@ -51,22 +51,22 @@ export default function ConsultarGame() {
       </div>
 
       <div className={styles.infoBox}>
-        <span className={styles.label}>Título:</span>
+        <span className={styles.label1}>Título:</span>
         <span className={styles.value}>{game.title}</span>
       </div>
 
       <div className={styles.infoBox}>
-        <span className={styles.label}>Consola:</span>
+        <span className={styles.label2}>Consola:</span>
         <span className={styles.value}>{game.platform?.name || game.platform_id}</span>
       </div>
 
       <div className={styles.infoBox}>
-        <span className={styles.label}>Categoría:</span>
+        <span className={styles.label3}>Categoría:</span>
         <span className={styles.value}>{game.category?.name || game.category_id}</span>
       </div>
 
       <div className={styles.infoBox}>
-        <span className={styles.label}>Año:</span>
+        <span className={styles.label4}>Año:</span>
         <span className={styles.value}>{game.year}</span>
       </div>
     </div>

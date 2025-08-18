@@ -1,0 +1,91 @@
+.container {
+  background-color: #814c4c;
+  color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  width: 350px;
+  margin: 0 auto;
+  position: relative;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.backBtn,
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: white;
+  position: absolute;
+  top: 10px;
+  cursor: pointer;
+}
+
+.backBtn {
+  left: 10px;
+}
+
+.closeBtn {
+  right: 10px;
+}
+
+.imageContainer {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.coverImage {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input {
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  background: #c48b8b;
+  color: #fff;
+}
+
+.input::placeholder {
+  color: #f0f0f0;
+}
+
+.fileLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #c48b8b;
+  padding: 12px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.fileInput {
+  display: none;
+}
+
+.submitBtn {
+  background: #41b883;
+  border: none;
+  border-radius: 25px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}

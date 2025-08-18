@@ -1,5 +1,8 @@
 .container {
   background-color: #8b4e52;
+  border-radius: 40px;
+  width: 400px;
+  margin: 10px auto;
   color: white;
   min-height: 100vh;
   display: flex;
@@ -14,7 +17,8 @@
   align-items: center;
   width: 100%;
   max-width: 400px;
-  margin-bottom: 20px;
+  margin-top: 25px;
+  margin-bottom: 60px;
 }
 
 .header h2 {
@@ -43,7 +47,7 @@
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid white;
+  border: 3.5px solid rgb(200, 161, 161);
 }
 
 .infoBox {
@@ -51,16 +55,32 @@
   justify-content: space-between;
   width: 100%;
   max-width: 400px;
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color:#fcececa0;
   border-radius: 12px;
-  padding: 12px 16px;
   margin: 8px 0;
 }
 
-.label {
-  font-weight: bold;
+.infoBox .label1 {
+  background-color: #bb8c8f;
+  padding: 12px 38.5px;
+  padding-left: 10px;
 }
+.infoBox .label2 {
+  background-color: #bb8c8f;
+  padding: 12px 25px;
+  padding-left: 10px;
+}
+.infoBox .label3 {
+  background-color: #bb8c8f;
+  padding: 12px 16px;
+  padding-left: 10px;
+}
+.infoBox .label4 {
+  background-color: #bb8c8f;
+  padding: 12px 50px;
+  padding-left: 10px;
 
+}
 .value {
   opacity: 0.9;
 }

@@ -1,8 +1,5 @@
 import { NextResponse } from "next/server";
-//Importamos el cliente de prisma para poder interactuar con la base de datos
-import { PrismaClient } from "@/app/generated/prisma";
-
-const prisma = new PrismaClient();
+import { prisma } from "@/lib/prisma";
 //Para listar los datos que estan en la base de datos
 
 export async function GET(){
